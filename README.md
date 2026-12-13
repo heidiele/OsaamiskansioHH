@@ -4,6 +4,7 @@
 ## Sisällys
 1. Kehittyminen ammatilliseksi opettajaksi (5 op)
     <br />HEKS 1
+    <br />HEKS 2
     <br />Aikataulusuunnitelma
     <br />1.6 jälkihionta: pohdinta opettajaidentiteetistä
 2. Ammattikasvatustiede (15 op)
@@ -17,5 +18,5 @@
 
 Muistiinpanot<br />
 Pedapaja<br />
-Lähdeluettelo (tba)
+
 
